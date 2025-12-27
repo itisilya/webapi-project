@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+sqlalchemy
+aiosqlite
+sqlmodel
+httpx
+websockets
+pydantic
+nats-py
